@@ -22,11 +22,12 @@
         <jackson-bom.version>3.1.8</jackson-bom.version>
         <thymeleaf.version>3.1.7.RELEASE</thymeleaf.version>
         <commons-lang3.version>3.22.0</commons-lang3.version>
-        <hibernate.version>7.4.17.Final</hibernate.version>
+        <hibernate.version>8.0.0.CR2</hibernate.version>
+        <jakarta-persistence.version>4.0.0-M8</jakarta-persistence.version>
         <spring-security.version>7.2.0</spring-security.version>
         <spring-framework.version>7.1.0</spring-framework.version>
         <thymeleaf.layout.version>4.0.1</thymeleaf.layout.version>
-        <broadleaf.bom.version>7.1.1-SNAPSHOT</broadleaf.bom.version>
+        <broadleaf.bom.version>7.2.0-SNAPSHOT</broadleaf.bom.version>
     </properties>
 
     <scm>
