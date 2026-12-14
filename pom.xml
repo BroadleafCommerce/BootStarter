@@ -3,7 +3,7 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>4.1.1</version>
+        <version>4.2.0</version>
         <relativePath />
     </parent>
 
@@ -16,15 +16,15 @@
     <url>https://www.broadleafcommerce.com</url>
 
     <properties>
-        <solr.version>9.10.1</solr.version>
+        <solr.version>9.11.0</solr.version>
         <quartz.version>2.5.2</quartz.version>
-		<tomcat.version>11.0.25</tomcat.version>
-        <jackson-bom.version>3.1.5</jackson-bom.version>
-        <thymeleaf.version>3.1.5.RELEASE</thymeleaf.version>
-        <commons-lang3.version>3.20.0</commons-lang3.version>
-        <hibernate.version>7.4.7.Final</hibernate.version>
-        <spring-security.version>7.0.7</spring-security.version>
-        <spring-framework.version>7.0.9</spring-framework.version>
+		<tomcat.version>11.0.27</tomcat.version>
+        <jackson-bom.version>3.1.8</jackson-bom.version>
+        <thymeleaf.version>3.1.7.RELEASE</thymeleaf.version>
+        <commons-lang3.version>3.22.0</commons-lang3.version>
+        <hibernate.version>7.4.17.Final</hibernate.version>
+        <spring-security.version>7.2.0</spring-security.version>
+        <spring-framework.version>7.1.0</spring-framework.version>
         <thymeleaf.layout.version>4.0.1</thymeleaf.layout.version>
         <broadleaf.bom.version>7.1.1-SNAPSHOT</broadleaf.bom.version>
     </properties>
