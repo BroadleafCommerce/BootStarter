@@ -11,12 +11,12 @@
     <description>Contains configuration for a Broadleaf Commerce Spring Boot starter project</description>
     <groupId>org.broadleafcommerce</groupId>
     <artifactId>broadleaf-boot-starter-parent</artifactId>
-    <version>7.1.1-SNAPSHOT</version>
+    <version>7.2.0-SOLR10</version>
     <packaging>pom</packaging>
     <url>https://www.broadleafcommerce.com</url>
 
     <properties>
-        <solr.version>9.11.0</solr.version>
+        <solr.version>10.1.0</solr.version>
         <quartz.version>2.5.2</quartz.version>
 		<tomcat.version>11.0.27</tomcat.version>
         <jackson-bom.version>3.1.8</jackson-bom.version>
@@ -26,7 +26,7 @@
         <spring-security.version>7.2.0</spring-security.version>
         <spring-framework.version>7.1.0</spring-framework.version>
         <thymeleaf.layout.version>4.0.1</thymeleaf.layout.version>
-        <broadleaf.bom.version>7.1.1-SNAPSHOT</broadleaf.bom.version>
+        <broadleaf.bom.version>7.2.0-SOLR10</broadleaf.bom.version>
     </properties>
 
     <scm>
